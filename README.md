@@ -1,4 +1,3 @@
-# Akosa18
 # Hi there 👋
 
 🔭 I’m currently an **undergraduate Computer Science student** gaining practical experience during my IT at **JACHINS Development Limited**.  
